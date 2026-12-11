@@ -1,0 +1,7 @@
+Nguồn: Poly Haven — https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+API: https://api.polyhaven.com/info/kloofendal_48d_partly_cloudy_puresky
+Giấy phép: CC0 1.0 (https://polyhaven.com/license)
+Ngày tải: 2026-12-07 (leader tải, chủ dự án duyệt trực tiếp: tải CC0 < 1 GB)
+sha256:
+5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198 *kit/assets/env/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr
+3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88 *kit/assets/env/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_4k.hdr

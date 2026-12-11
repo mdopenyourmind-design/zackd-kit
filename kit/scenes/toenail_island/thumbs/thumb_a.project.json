@@ -1,0 +1,9 @@
+{
+ "name": "thumb_a",
+ "note": "Thumbnail A (cảnh tĩnh) — dựng bằng make_thumbs.mjs, không phải video.",
+ "plugins": ["core/look.js"],
+ "timeline": [
+  { "id": "thumb_a", "scene": "thumb_a.js", "start": 0, "dur": 1,
+    "env": { "preset": "sea_midday", "seaY": 0, "sunAz": -80, "waves": 0.32, "haze": 0.18, "blur": 0.08, "exposure": 1.0, "fill": 0.2, "sun": 1.3 } }
+ ]
+}

@@ -1,0 +1,15 @@
+# sản phẩm build / file tạm
+**/_cache/
+**/out/
+**/_work/
+**/_tmp*/
+**/_snap/
+node_modules/
+__pycache__/
+*.log
+# khoá / bí mật — KHÔNG đưa lên
+.env
+*.env
+**/config.local.json
+**/*secret*
+**/*apikey*

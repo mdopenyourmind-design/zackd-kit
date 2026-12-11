@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kit/audio/audio.schema.json",
+  "title": "projects/<tên>/audio.json — âm thanh của một Shorts (M15 Zack D)",
+  "description": "Khai nhạc, giọng, SFX theo giây phim. Bộ kiểm thật (có mã lỗi A01…A16) là kit/audio/schema.mjs; file này để trình soạn thảo gợi ý.",
+  "type": "object",
+  "required": ["seed"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "note": { "type": "string" },
+    "seed": { "description": "Cùng seed -> cùng nhạc và cùng biến thể SFX (tất định).", "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "integer" }] },
+    "duration": { "description": "Giây. Bỏ trống = số khung MP4 trong out/ ÷ 60. Lệch MP4 quá 1 khung -> A10.", "type": "number", "exclusiveMinimum": 0, "maximum": 600 },
+    "music": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "object", "required": ["mood"], "properties": {
+          "mood": { "enum": ["curious", "tense", "clean_tech", "warm"] },
+          "gainDb": { "type": "number", "minimum": -24, "maximum": 6, "default": 0 },
+          "note": { "type": "string" } } }
+      ]
+    },
+    "voice": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/clip" },
+        { "type": "array", "items": { "$ref": "#/$defs/clip" } }
+      ]
+    },
+    "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },
+    "quiet": { "description": "Khoảng được phép im (cổng im lặng bỏ qua).", "type": "array", "items": { "type": "array", "prefixItems": [{ "type": "number", "minimum": 0 }, { "type": "number" }], "minItems": 2, "maxItems": 2 } }
+  },
+  "$defs": {
+    "clip": {
+      "type": "object", "required": ["file"],
+      "properties": {
+        "file": { "description": "Tuyệt đối, hoặc tương đối thư mục dự án, hoặc tương đối gốc ROOT (vd. kit/voice/samples/splinters/voice.wav).", "type": "string" },
+        "offset": { "description": "Giây phim lúc đoạn giọng bắt đầu.", "type": "number", "minimum": 0, "default": 0 },
+        "in": { "description": "Giây trong file giọng (cắt đầu).", "type": "number", "minimum": 0, "default": 0 },
+        "out": { "description": "Giây trong file giọng (cắt cuối). Bỏ trống = hết file.", "type": "number" },
+        "gainDb": { "type": "number", "minimum": -12, "maximum": 6, "default": 0 },
+        "note": { "type": "string" }
+      }
+    },
+    "event": {
+      "type": "object", "required": ["t", "type"],
+      "properties": {
+        "t": { "description": "Giây phim. whoosh / riser / drop: lúc ĐỈNH (tới nơi); loại khác: lúc bắt đầu.", "type": "number", "minimum": 0 },
+        "type": { "enum": ["impact", "hit", "squish", "splash", "drop", "whoosh", "riser", "spark", "pop", "tick", "alert", "heartbeat", "scan"] },
+        "material": { "description": "Chỉ cho impact.", "enum": ["metal", "wood", "glass", "soft"], "default": "metal" },
+        "gain": { "description": "dB cộng thêm vào mức của loại (bảng SFX_TABLE).", "type": "number", "minimum": -24, "maximum": 6 },
+        "dur": { "description": "Giây (splash, drop, whoosh, riser, spark, tick, scan).", "type": "number", "exclusiveMinimum": 0, "maximum": 6 },
+        "pan": { "description": "−1 trái … +1 phải (whoosh: dấu = hướng lia).", "type": "number", "minimum": -1, "maximum": 1 },
+        "count": { "description": "heartbeat: số nhịp.", "type": "integer", "minimum": 1, "maximum": 8 },
+        "bpm": { "description": "heartbeat: nhịp/phút.", "type": "number", "minimum": 40, "maximum": 160 },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

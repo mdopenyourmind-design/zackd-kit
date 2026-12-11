@@ -1,0 +1,60 @@
+{
+ "holes_filled": {
+  "hand_r": 0,
+  "foot_l": 0,
+  "hand_l": 0,
+  "foot_r": 0
+ },
+ "hand_r": {
+  "tris": 31044,
+  "verts": 15534,
+  "bones": 17,
+  "zero_weight_verts_fixed": 0,
+  "nail_faces": [
+   466,
+   466,
+   466,
+   466,
+   466
+  ]
+ },
+ "foot_l": {
+  "tris": 40430,
+  "verts": 20227,
+  "bones": 8,
+  "zero_weight_verts_fixed": 0,
+  "nail_faces": [
+   466,
+   466,
+   466,
+   466,
+   466
+  ]
+ },
+ "hand_l": {
+  "tris": 31044,
+  "verts": 15534,
+  "bones": 17,
+  "zero_weight_verts_fixed": 0,
+  "nail_faces": [
+   466,
+   466,
+   466,
+   466,
+   466
+  ]
+ },
+ "foot_r": {
+  "tris": 40430,
+  "verts": 20227,
+  "bones": 8,
+  "zero_weight_verts_fixed": 0,
+  "nail_faces": [
+   466,
+   466,
+   466,
+   466,
+   466
+  ]
+ }
+}

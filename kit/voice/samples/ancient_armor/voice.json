@@ -1,0 +1,585 @@
+{
+ "voice": {
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "voice_id": "raYPS0b2ZPlIzZWkcD0G",
+  "voice_name": "Lars"
+ },
+ "duration_s": 38.766,
+ "sample_rate": 48000,
+ "tempo_applied": 1.05,
+ "timing_source": "sentence: API SRT cues remapped through pause-edit + tempo; words: estimated by letter count",
+ "word_timing": "estimated",
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Zwei Millimeter vor dem Stahl: Stoppt eine Ritterrüstung die Kugel?",
+   "tts": "Zwei Millimeter vor dem Stahl: Stoppt eine Ritterrüstung die Kugel?",
+   "start": 0.015,
+   "end": 2.844,
+   "words": [
+    {
+     "word": "Zwei",
+     "start": 0.015,
+     "end": 0.217
+    },
+    {
+     "word": "Millimeter",
+     "start": 0.217,
+     "end": 0.723
+    },
+    {
+     "word": "vor",
+     "start": 0.723,
+     "end": 0.874
+    },
+    {
+     "word": "dem",
+     "start": 0.874,
+     "end": 1.026
+    },
+    {
+     "word": "Stahl:",
+     "start": 1.026,
+     "end": 1.278
+    },
+    {
+     "word": "Stoppt",
+     "start": 1.278,
+     "end": 1.581
+    },
+    {
+     "word": "eine",
+     "start": 1.581,
+     "end": 1.784
+    },
+    {
+     "word": "Ritterrüstung",
+     "start": 1.784,
+     "end": 2.44
+    },
+    {
+     "word": "die",
+     "start": 2.44,
+     "end": 2.592
+    },
+    {
+     "word": "Kugel?",
+     "start": 2.592,
+     "end": 2.844
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Viele denken: Ja. Genau da liegt der Denkfehler.",
+   "tts": "Viele denken: Ja. Genau da liegt der Denkfehler. ¶",
+   "start": 3.104,
+   "end": 5.914,
+   "words": [
+    {
+     "word": "Viele",
+     "start": 3.104,
+     "end": 3.474
+    },
+    {
+     "word": "denken:",
+     "start": 3.474,
+     "end": 3.917
+    },
+    {
+     "word": "Ja.",
+     "start": 3.917,
+     "end": 4.065
+    },
+    {
+     "word": "Genau",
+     "start": 4.065,
+     "end": 4.435
+    },
+    {
+     "word": "da",
+     "start": 4.435,
+     "end": 4.583
+    },
+    {
+     "word": "liegt",
+     "start": 4.583,
+     "end": 4.953
+    },
+    {
+     "word": "der",
+     "start": 4.953,
+     "end": 5.174
+    },
+    {
+     "word": "Denkfehler.",
+     "start": 5.174,
+     "end": 5.914
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Ein Kettenhemd blockt Schwerthiebe mit 120 Joule, Plattenpanzer verteilt stumpfe Wucht über die Fläche.",
+   "tts": "Ein Kettenhemd blockt Schwerthiebe mit hundertzwanzig Dschul, Plattenpanzer verteilt stumpfe Wucht über die Fläche.",
+   "start": 6.444,
+   "end": 11.595,
+   "words": [
+    {
+     "word": "Ein",
+     "start": 6.444,
+     "end": 6.62
+    },
+    {
+     "word": "Kettenhemd",
+     "start": 6.62,
+     "end": 7.205
+    },
+    {
+     "word": "blockt",
+     "start": 7.205,
+     "end": 7.556
+    },
+    {
+     "word": "Schwerthiebe",
+     "start": 7.556,
+     "end": 8.258
+    },
+    {
+     "word": "mit",
+     "start": 8.258,
+     "end": 8.434
+    },
+    {
+     "word": "120",
+     "start": 8.434,
+     "end": 8.61
+    },
+    {
+     "word": "Joule,",
+     "start": 8.61,
+     "end": 8.902
+    },
+    {
+     "word": "Plattenpanzer",
+     "start": 8.902,
+     "end": 9.663
+    },
+    {
+     "word": "verteilt",
+     "start": 9.663,
+     "end": 10.131
+    },
+    {
+     "word": "stumpfe",
+     "start": 10.131,
+     "end": 10.541
+    },
+    {
+     "word": "Wucht",
+     "start": 10.541,
+     "end": 10.834
+    },
+    {
+     "word": "über",
+     "start": 10.834,
+     "end": 11.068
+    },
+    {
+     "word": "die",
+     "start": 11.068,
+     "end": 11.243
+    },
+    {
+     "word": "Fläche.",
+     "start": 11.243,
+     "end": 11.595
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Doch trifft die Wucht einen Punkt, gibt der Stahl nach.",
+   "tts": "Doch trifft die Wucht einen Punkt, gibt der Stahl nach.",
+   "start": 11.903,
+   "end": 14.225,
+   "words": [
+    {
+     "word": "Doch",
+     "start": 11.903,
+     "end": 12.114
+    },
+    {
+     "word": "trifft",
+     "start": 12.114,
+     "end": 12.431
+    },
+    {
+     "word": "die",
+     "start": 12.431,
+     "end": 12.589
+    },
+    {
+     "word": "Wucht",
+     "start": 12.589,
+     "end": 12.853
+    },
+    {
+     "word": "einen",
+     "start": 12.853,
+     "end": 13.117
+    },
+    {
+     "word": "Punkt,",
+     "start": 13.117,
+     "end": 13.38
+    },
+    {
+     "word": "gibt",
+     "start": 13.38,
+     "end": 13.591
+    },
+    {
+     "word": "der",
+     "start": 13.591,
+     "end": 13.75
+    },
+    {
+     "word": "Stahl",
+     "start": 13.75,
+     "end": 14.014
+    },
+    {
+     "word": "nach.",
+     "start": 14.014,
+     "end": 14.225
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "In Augsburg und Nürnberg prüften Plattner ihre Rüstungen per Beschuss: eine Delle, kein Loch – „kugelsicher“ war geboren.",
+   "tts": "In Augsburg und Nürnberg prüften Plattner ihre Rüstungen per Beschuss: eine Delle, kein Loch, kugelsicher war geboren. ¶",
+   "start": 14.588,
+   "end": 20.175,
+   "words": [
+    {
+     "word": "In",
+     "start": 14.588,
+     "end": 14.702
+    },
+    {
+     "word": "Augsburg",
+     "start": 14.702,
+     "end": 15.158
+    },
+    {
+     "word": "und",
+     "start": 15.158,
+     "end": 15.329
+    },
+    {
+     "word": "Nürnberg",
+     "start": 15.329,
+     "end": 15.785
+    },
+    {
+     "word": "prüften",
+     "start": 15.785,
+     "end": 16.184
+    },
+    {
+     "word": "Plattner",
+     "start": 16.184,
+     "end": 16.64
+    },
+    {
+     "word": "ihre",
+     "start": 16.64,
+     "end": 16.868
+    },
+    {
+     "word": "Rüstungen",
+     "start": 16.868,
+     "end": 17.381
+    },
+    {
+     "word": "per",
+     "start": 17.381,
+     "end": 17.552
+    },
+    {
+     "word": "Beschuss:",
+     "start": 17.552,
+     "end": 18.008
+    },
+    {
+     "word": "eine",
+     "start": 18.008,
+     "end": 18.237
+    },
+    {
+     "word": "Delle,",
+     "start": 18.237,
+     "end": 18.522
+    },
+    {
+     "word": "kein",
+     "start": 18.522,
+     "end": 18.75
+    },
+    {
+     "word": "Loch",
+     "start": 18.75,
+     "end": 18.978
+    },
+    {
+     "word": "„kugelsicher“",
+     "start": 18.978,
+     "end": 19.605
+    },
+    {
+     "word": "war",
+     "start": 19.605,
+     "end": 19.776
+    },
+    {
+     "word": "geboren.",
+     "start": 19.776,
+     "end": 20.175
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Heute trifft eine 9-Millimeter-Parabellum mit 1.400 km/h.",
+   "tts": "Heute trifft eine Neun-Millimeter-Parabellum mit vierzehnhundert Stundenkilometern.",
+   "start": 20.873,
+   "end": 24.439,
+   "words": [
+    {
+     "word": "Heute",
+     "start": 20.873,
+     "end": 21.26
+    },
+    {
+     "word": "trifft",
+     "start": 21.26,
+     "end": 21.726
+    },
+    {
+     "word": "eine",
+     "start": 21.726,
+     "end": 22.036
+    },
+    {
+     "word": "9-Millimeter-Parabellum",
+     "start": 22.036,
+     "end": 23.663
+    },
+    {
+     "word": "mit",
+     "start": 23.663,
+     "end": 23.896
+    },
+    {
+     "word": "1.400",
+     "start": 23.896,
+     "end": 24.206
+    },
+    {
+     "word": "km/h.",
+     "start": 24.206,
+     "end": 24.439
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Über 500 Joule auf 63 Quadratmillimetern – acht Joule pro Quadratmillimeter.",
+   "tts": "Über fünfhundert Dschul auf dreiundsechzig Quadratmillimetern, acht Dschul pro Quadratmillimeter.",
+   "start": 24.754,
+   "end": 29.717,
+   "words": [
+    {
+     "word": "Über",
+     "start": 24.754,
+     "end": 25.064
+    },
+    {
+     "word": "500",
+     "start": 25.064,
+     "end": 25.297
+    },
+    {
+     "word": "Joule",
+     "start": 25.297,
+     "end": 25.684
+    },
+    {
+     "word": "auf",
+     "start": 25.684,
+     "end": 25.917
+    },
+    {
+     "word": "63",
+     "start": 25.917,
+     "end": 26.072
+    },
+    {
+     "word": "Quadratmillimetern",
+     "start": 26.072,
+     "end": 27.468
+    },
+    {
+     "word": "acht",
+     "start": 27.468,
+     "end": 27.778
+    },
+    {
+     "word": "Joule",
+     "start": 27.778,
+     "end": 28.166
+    },
+    {
+     "word": "pro",
+     "start": 28.166,
+     "end": 28.398
+    },
+    {
+     "word": "Quadratmillimeter.",
+     "start": 28.398,
+     "end": 29.717
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Der Stahl reißt, glühende Splitter schießen hinten heraus.",
+   "tts": "Der Stahl reißt, glühende Splitter schießen hinten heraus.",
+   "start": 30.01,
+   "end": 32.951,
+   "words": [
+    {
+     "word": "Der",
+     "start": 30.01,
+     "end": 30.19
+    },
+    {
+     "word": "Stahl",
+     "start": 30.19,
+     "end": 30.49
+    },
+    {
+     "word": "reißt,",
+     "start": 30.49,
+     "end": 30.79
+    },
+    {
+     "word": "glühende",
+     "start": 30.79,
+     "end": 31.271
+    },
+    {
+     "word": "Splitter",
+     "start": 31.271,
+     "end": 31.751
+    },
+    {
+     "word": "schießen",
+     "start": 31.751,
+     "end": 32.231
+    },
+    {
+     "word": "hinten",
+     "start": 32.231,
+     "end": 32.591
+    },
+    {
+     "word": "heraus.",
+     "start": 32.591,
+     "end": 32.951
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Das Kettenhemd? Keine Chance.",
+   "tts": "Das Kettenhemd? Keine Chance.",
+   "start": 33.166,
+   "end": 34.82,
+   "words": [
+    {
+     "word": "Das",
+     "start": 33.166,
+     "end": 33.372
+    },
+    {
+     "word": "Kettenhemd?",
+     "start": 33.372,
+     "end": 34.062
+    },
+    {
+     "word": "Keine",
+     "start": 34.062,
+     "end": 34.407
+    },
+    {
+     "word": "Chance.",
+     "start": 34.407,
+     "end": 34.82
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Alte Schmiedekunst gegen moderne Ballistik – alles entscheidet sich …",
+   "tts": "Alte Schmiedekunst gegen moderne Ballistik, alles entscheidet sich… ⟂ in einem einzigen Augenblick.",
+   "start": 35.172,
+   "end": 38.29,
+   "words": [
+    {
+     "word": "Alte",
+     "start": 35.172,
+     "end": 35.387
+    },
+    {
+     "word": "Schmiedekunst",
+     "start": 35.387,
+     "end": 36.085
+    },
+    {
+     "word": "gegen",
+     "start": 36.085,
+     "end": 36.354
+    },
+    {
+     "word": "moderne",
+     "start": 36.354,
+     "end": 36.731
+    },
+    {
+     "word": "Ballistik",
+     "start": 36.731,
+     "end": 37.214
+    },
+    {
+     "word": "alles",
+     "start": 37.214,
+     "end": 37.483
+    },
+    {
+     "word": "entscheidet",
+     "start": 37.483,
+     "end": 38.075
+    },
+    {
+     "word": "sich",
+     "start": 38.075,
+     "end": 38.29
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "MẪU sổ số liệu (M16). Chép thành projects/<tên>/facts.json rồi thay toàn bộ. Số và nguồn dưới đây là VÍ DỤ (example.org), không phải số thật. status: verified = đã đối chiếu nguồn, được lên hình | unverified = chưa kiểm, KHÔNG được lên hình | illustrative = số chọn để minh hoạ, lên hình được nhưng không nói như số đo. Trên phần tử chữ của project.json, gắn \"fact\": \"F01\" (hoặc [\"F01\",\"F02\"]). Kiểm: node kit/tools/qa_facts.mjs --project <tên>. Nguồn ý tưởng: sổ Fxx của skill explainer-script-factcheck và KURZGESAGT STYLE (D:\\kit), viết lại.",
+  "facts": [
+    {
+      "id": "F01",
+      "claim": "Nhiệt độ cơ thể bình thường của người lớn (ví dụ)",
+      "value": 37,
+      "unit": "°C",
+      "source_url": "https://example.org/nguon-vi-du-1",
+      "source_title": "Tên bài / sách nguồn (ví dụ)",
+      "checked_on": "2026-12-06",
+      "status": "verified"
+    },
+    {
+      "id": "F02",
+      "claim": "Đường kính dằm trong cảnh minh hoạ (số chọn để vẽ)",
+      "value": 950,
+      "unit": "µm",
+      "source_url": "",
+      "source_title": "",
+      "checked_on": "",
+      "status": "illustrative"
+    },
+    {
+      "id": "F03",
+      "claim": "Một số chưa kiểm (ví dụ) — chưa được lên hình",
+      "value": 48,
+      "unit": "mmHg",
+      "source_url": "https://example.org/nguon-vi-du-3",
+      "source_title": "Nguồn chưa đọc (ví dụ)",
+      "checked_on": "",
+      "status": "unverified"
+    }
+  ]
+}

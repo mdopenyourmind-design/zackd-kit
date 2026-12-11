@@ -1,0 +1,2 @@
+{ "name": "hardtest_ref_token", "note": "QA màu: thêm cầu trơn màu token gỗ / thép phía trước để so màu ảnh ra.", "plugins": ["core/look.js"],
+  "timeline": [ { "id": "hard", "scene": "_hardtest", "params": { "ref": true, "cam": { "az": -3, "el": 14, "dist": 2.6, "target": [0, 0.16, 0.35] } } } ] }

@@ -1,0 +1,7 @@
+Nguồn: Poly Haven — https://polyhaven.com/a/belfast_sunset_puresky
+API: https://api.polyhaven.com/info/belfast_sunset_puresky
+Giấy phép: CC0 1.0 (https://polyhaven.com/license)
+Ngày tải: 2026-12-07 (leader tải, chủ dự án duyệt trực tiếp: tải CC0 < 1 GB)
+sha256:
+273003109ca1cfb798ce6b96e09ac8440f763d0ef0c376bbe77492613540b4a3 *kit/assets/env/belfast_sunset_puresky/belfast_sunset_puresky_2k.hdr
+cafc52b99ce15d84bd039826a0333f5ab0259d8c1f4feb2f7faf5fafa039108a *kit/assets/env/belfast_sunset_puresky/belfast_sunset_puresky_4k.hdr

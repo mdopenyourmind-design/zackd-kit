@@ -1,0 +1,206 @@
+{
+ "mau": [
+  {
+   "t": 0.5,
+   "label": "Was passiert,",
+   "id": "phu_de_1",
+   "fs": 78,
+   "gaps": [
+    25
+   ],
+   "em": [
+    0.32
+   ]
+  },
+  {
+   "t": 2.933333333333333,
+   "label": "Nordsee werfen? — \"werfen?\" đang phóng lò xo",
+   "id": "phu_de_4",
+   "fs": 78,
+   "gaps": [
+    20
+   ],
+   "em": [
+    0.26
+   ]
+  },
+  {
+   "t": 5.2,
+   "label": "Eine Rieseninsel? — từ dài đang phóng",
+   "id": "phu_de_5",
+   "fs": 78,
+   "gaps": [
+    26
+   ],
+   "em": [
+    0.33
+   ]
+  },
+  {
+   "t": 5.55,
+   "label": "Eine Rieseninsel?",
+   "id": "phu_de_5",
+   "fs": 78,
+   "gaps": [
+    26
+   ],
+   "em": [
+    0.33
+   ]
+  },
+  {
+   "t": 6.55,
+   "label": "Falsch gedacht.",
+   "id": "phu_de_6",
+   "fs": 78,
+   "gaps": [
+    23
+   ],
+   "em": [
+    0.29
+   ]
+  },
+  {
+   "t": 9.333333333333334,
+   "label": "Und schwimmen?",
+   "id": "phu_de_7",
+   "fs": 78,
+   "gaps": [
+    24
+   ],
+   "em": [
+    0.31
+   ]
+  },
+  {
+   "t": 10.583333333333334,
+   "label": "tiêu đề: Was passiert danach? (khối vàng)",
+   "id": "tieu_de_1",
+   "fs": 92,
+   "gaps": [
+    24,
+    24
+   ],
+   "em": [
+    0.26,
+    0.26
+   ]
+  }
+ ],
+ "_texttest2": [
+  {
+   "t": 2.4,
+   "label": "science · Entzündungsreaktion (từ đơn dài)",
+   "id": "phu_de_2",
+   "fs": 78,
+   "gaps": [],
+   "em": []
+  },
+  {
+   "t": 3.12,
+   "label": "science · weiten sich Blutgefäße",
+   "id": "phu_de_3",
+   "fs": 78,
+   "gaps": [
+    25
+   ],
+   "em": [
+    0.32
+   ]
+  },
+  {
+   "t": 5.45,
+   "label": "science · 50 % (khối) mehr Blut",
+   "id": "phu_de_6",
+   "fs": 78,
+   "gaps": [
+    24,
+    23
+   ],
+   "em": [
+    0.31,
+    0.29
+   ]
+  },
+  {
+   "t": 4.2,
+   "label": "science · 37,5 °C, 120 µm",
+   "id": "phu_de_5",
+   "fs": 78,
+   "gaps": [
+    21,
+    29,
+    20
+   ],
+   "em": [
+    0.27,
+    0.37,
+    0.26
+   ]
+  },
+  {
+   "t": 9.12,
+   "label": "pill · weiten sich Blutgefäße",
+   "id": "phu_de_9",
+   "fs": 76,
+   "gaps": [
+    35
+   ],
+   "em": [
+    0.46
+   ]
+  },
+  {
+   "t": 11.45,
+   "label": "pill · 50 % (viên vàng) mehr Blut",
+   "id": "phu_de_12",
+   "fs": 76,
+   "gaps": [
+    25,
+    36,
+    36
+   ],
+   "em": [
+    0.33,
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "t": 15.12,
+   "label": "kinetic · weiten sich Blutgefäße",
+   "id": "phu_de_15",
+   "fs": 78,
+   "gaps": [
+    23
+   ],
+   "em": [
+    0.29
+   ]
+  },
+  {
+   "t": 17.45,
+   "label": "kinetic · 50 % (chữ vàng bật) mehr Blut",
+   "id": "phu_de_18",
+   "fs": 78,
+   "gaps": [
+    16,
+    23,
+    23
+   ],
+   "em": [
+    0.21,
+    0.29,
+    0.29
+   ]
+  },
+  {
+   "t": 0.9,
+   "label": "science · hook 2 tầng",
+   "id": "science/tieu_de_1",
+   "fs": 96,
+   "gaps": [],
+   "em": []
+  }
+ ]
+}

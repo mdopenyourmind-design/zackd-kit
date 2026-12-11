@@ -1,0 +1,626 @@
+{
+ "voice": {
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "voice_id": "raYPS0b2ZPlIzZWkcD0G",
+  "voice_name": "Lars"
+ },
+ "duration_s": 35.207,
+ "sample_rate": 48000,
+ "tempo_applied": 1,
+ "timing_source": "sentence: API SRT cues remapped through pause-edit + tempo; words: estimated by letter count",
+ "word_timing": "estimated",
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Ein Holzsplitter – 2,4 Millimeter tief im Finger.",
+   "tts": "Ein Holzsplitter – zwei Komma vier Millimeter tief im Finger.",
+   "start": 0.04,
+   "end": 2.84,
+   "words": [
+    {
+     "word": "Ein",
+     "start": 0.04,
+     "end": 0.255
+    },
+    {
+     "word": "Holzsplitter",
+     "start": 0.255,
+     "end": 1.117
+    },
+    {
+     "word": "2,4",
+     "start": 1.117,
+     "end": 1.261
+    },
+    {
+     "word": "Millimeter",
+     "start": 1.261,
+     "end": 1.978
+    },
+    {
+     "word": "tief",
+     "start": 1.978,
+     "end": 2.266
+    },
+    {
+     "word": "im",
+     "start": 2.266,
+     "end": 2.409
+    },
+    {
+     "word": "Finger.",
+     "start": 2.409,
+     "end": 2.84
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Keine Pinzette kriegt ihn zu fassen?",
+   "tts": "Keine Pinzette kriegt ihn zu fassen?",
+   "start": 3.08,
+   "end": 4.542,
+   "words": [
+    {
+     "word": "Keine",
+     "start": 3.08,
+     "end": 3.324
+    },
+    {
+     "word": "Pinzette",
+     "start": 3.324,
+     "end": 3.714
+    },
+    {
+     "word": "kriegt",
+     "start": 3.714,
+     "end": 4.006
+    },
+    {
+     "word": "ihn",
+     "start": 4.006,
+     "end": 4.152
+    },
+    {
+     "word": "zu",
+     "start": 4.152,
+     "end": 4.25
+    },
+    {
+     "word": "fassen?",
+     "start": 4.25,
+     "end": 4.542
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Dann startet dein Körper das Notfallprogramm.",
+   "tts": "Dann startet dein Körper das Notfallprogramm.",
+   "start": 4.794,
+   "end": 6.942,
+   "words": [
+    {
+     "word": "Dann",
+     "start": 4.794,
+     "end": 5.014
+    },
+    {
+     "word": "startet",
+     "start": 5.014,
+     "end": 5.4
+    },
+    {
+     "word": "dein",
+     "start": 5.4,
+     "end": 5.62
+    },
+    {
+     "word": "Körper",
+     "start": 5.62,
+     "end": 5.95
+    },
+    {
+     "word": "das",
+     "start": 5.95,
+     "end": 6.116
+    },
+    {
+     "word": "Notfallprogramm.",
+     "start": 6.116,
+     "end": 6.942
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "In der Lederhaut schlägt der Fremdkörper Alarm.",
+   "tts": "In der Lederhaut schlägt der Fremdkörper Alarm.",
+   "start": 6.942,
+   "end": 9.077,
+   "words": [
+    {
+     "word": "In",
+     "start": 6.942,
+     "end": 7.049
+    },
+    {
+     "word": "der",
+     "start": 7.049,
+     "end": 7.209
+    },
+    {
+     "word": "Lederhaut",
+     "start": 7.209,
+     "end": 7.689
+    },
+    {
+     "word": "schlägt",
+     "start": 7.689,
+     "end": 8.063
+    },
+    {
+     "word": "der",
+     "start": 8.063,
+     "end": 8.223
+    },
+    {
+     "word": "Fremdkörper",
+     "start": 8.223,
+     "end": 8.81
+    },
+    {
+     "word": "Alarm.",
+     "start": 8.81,
+     "end": 9.077
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Millionen Abwehrzellen rasen zur Wunde – Kamikazezellen, die Bakterien bekämpfen und sich selbst opfern.",
+   "tts": "Millionen Abwehrzellen rasen zur Wunde – Kamikaazezellen, die Bakterien bekämpfen und sich selbst opfern. ¶",
+   "start": 9.349,
+   "end": 14.858,
+   "words": [
+    {
+     "word": "Millionen",
+     "start": 9.349,
+     "end": 9.912
+    },
+    {
+     "word": "Abwehrzellen",
+     "start": 9.912,
+     "end": 10.664
+    },
+    {
+     "word": "rasen",
+     "start": 10.664,
+     "end": 10.977
+    },
+    {
+     "word": "zur",
+     "start": 10.977,
+     "end": 11.164
+    },
+    {
+     "word": "Wunde",
+     "start": 11.164,
+     "end": 11.478
+    },
+    {
+     "word": "Kamikazezellen,",
+     "start": 11.478,
+     "end": 12.354
+    },
+    {
+     "word": "die",
+     "start": 12.354,
+     "end": 12.542
+    },
+    {
+     "word": "Bakterien",
+     "start": 12.542,
+     "end": 13.105
+    },
+    {
+     "word": "bekämpfen",
+     "start": 13.105,
+     "end": 13.669
+    },
+    {
+     "word": "und",
+     "start": 13.669,
+     "end": 13.856
+    },
+    {
+     "word": "sich",
+     "start": 13.856,
+     "end": 14.107
+    },
+    {
+     "word": "selbst",
+     "start": 14.107,
+     "end": 14.482
+    },
+    {
+     "word": "opfern.",
+     "start": 14.482,
+     "end": 14.858
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Eiter ist also nur Abfall?",
+   "tts": "Eiter ist also nur Abfall?",
+   "start": 15.388,
+   "end": 16.734,
+   "words": [
+    {
+     "word": "Eiter",
+     "start": 15.388,
+     "end": 15.709
+    },
+    {
+     "word": "ist",
+     "start": 15.709,
+     "end": 15.901
+    },
+    {
+     "word": "also",
+     "start": 15.901,
+     "end": 16.157
+    },
+    {
+     "word": "nur",
+     "start": 16.157,
+     "end": 16.349
+    },
+    {
+     "word": "Abfall?",
+     "start": 16.349,
+     "end": 16.734
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Falsch gedacht!",
+   "tts": "Falsch gedacht! ¶",
+   "start": 16.955,
+   "end": 17.759,
+   "words": [
+    {
+     "word": "Falsch",
+     "start": 16.955,
+     "end": 17.326
+    },
+    {
+     "word": "gedacht!",
+     "start": 17.326,
+     "end": 17.759
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Unter der Haut entsteht eine Hydraulikkammer mit 1,85 bar.",
+   "tts": "Unter der Haut entsteht eine Hydraulik-Kammer mit eins Komma acht fünf Bar.",
+   "start": 18.298,
+   "end": 21.858,
+   "words": [
+    {
+     "word": "Unter",
+     "start": 18.298,
+     "end": 18.669
+    },
+    {
+     "word": "der",
+     "start": 18.669,
+     "end": 18.891
+    },
+    {
+     "word": "Haut",
+     "start": 18.891,
+     "end": 19.188
+    },
+    {
+     "word": "entsteht",
+     "start": 19.188,
+     "end": 19.781
+    },
+    {
+     "word": "eine",
+     "start": 19.781,
+     "end": 20.078
+    },
+    {
+     "word": "Hydraulikkammer",
+     "start": 20.078,
+     "end": 21.19
+    },
+    {
+     "word": "mit",
+     "start": 21.19,
+     "end": 21.413
+    },
+    {
+     "word": "1,85",
+     "start": 21.413,
+     "end": 21.635
+    },
+    {
+     "word": "bar.",
+     "start": 21.635,
+     "end": 21.858
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Dieser Druck schiebt den Splitter wie ein Kolben nach oben.",
+   "tts": "Dieser Druck schiebt den Splitter wie ein Kolben nach oben.",
+   "start": 22.093,
+   "end": 24.737,
+   "words": [
+    {
+     "word": "Dieser",
+     "start": 22.093,
+     "end": 22.417
+    },
+    {
+     "word": "Druck",
+     "start": 22.417,
+     "end": 22.687
+    },
+    {
+     "word": "schiebt",
+     "start": 22.687,
+     "end": 23.065
+    },
+    {
+     "word": "den",
+     "start": 23.065,
+     "end": 23.227
+    },
+    {
+     "word": "Splitter",
+     "start": 23.227,
+     "end": 23.658
+    },
+    {
+     "word": "wie",
+     "start": 23.658,
+     "end": 23.82
+    },
+    {
+     "word": "ein",
+     "start": 23.82,
+     "end": 23.982
+    },
+    {
+     "word": "Kolben",
+     "start": 23.982,
+     "end": 24.306
+    },
+    {
+     "word": "nach",
+     "start": 24.306,
+     "end": 24.522
+    },
+    {
+     "word": "oben.",
+     "start": 24.522,
+     "end": 24.737
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Und die Oberhaut hilft wie ein Förderband mit.",
+   "tts": "Und die Oberhaut hilft wie ein Förderband mit.",
+   "start": 24.981,
+   "end": 27.028,
+   "words": [
+    {
+     "word": "Und",
+     "start": 24.981,
+     "end": 25.143
+    },
+    {
+     "word": "die",
+     "start": 25.143,
+     "end": 25.305
+    },
+    {
+     "word": "Oberhaut",
+     "start": 25.305,
+     "end": 25.736
+    },
+    {
+     "word": "hilft",
+     "start": 25.736,
+     "end": 26.005
+    },
+    {
+     "word": "wie",
+     "start": 26.005,
+     "end": 26.166
+    },
+    {
+     "word": "ein",
+     "start": 26.166,
+     "end": 26.328
+    },
+    {
+     "word": "Förderband",
+     "start": 26.328,
+     "end": 26.867
+    },
+    {
+     "word": "mit.",
+     "start": 26.867,
+     "end": 27.028
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Die Schwellung geht zurück, die Spitze bricht durch.",
+   "tts": "Die Schwellung geht zurück, die Spitze bricht durch. ¶",
+   "start": 27.263,
+   "end": 29.572,
+   "words": [
+    {
+     "word": "Die",
+     "start": 27.263,
+     "end": 27.424
+    },
+    {
+     "word": "Schwellung",
+     "start": 27.424,
+     "end": 27.961
+    },
+    {
+     "word": "geht",
+     "start": 27.961,
+     "end": 28.176
+    },
+    {
+     "word": "zurück,",
+     "start": 28.176,
+     "end": 28.498
+    },
+    {
+     "word": "die",
+     "start": 28.498,
+     "end": 28.659
+    },
+    {
+     "word": "Spitze",
+     "start": 28.659,
+     "end": 28.981
+    },
+    {
+     "word": "bricht",
+     "start": 28.981,
+     "end": 29.303
+    },
+    {
+     "word": "durch.",
+     "start": 29.303,
+     "end": 29.572
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Einmal ziehen.",
+   "tts": "Einmal ziehen.",
+   "start": 30.078,
+   "end": 30.965,
+   "words": [
+    {
+     "word": "Einmal",
+     "start": 30.078,
+     "end": 30.522
+    },
+    {
+     "word": "ziehen.",
+     "start": 30.522,
+     "end": 30.965
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Und alles ist raus.",
+   "tts": "Und alles ist raus. ¶",
+   "start": 30.965,
+   "end": 31.814,
+   "words": [
+    {
+     "word": "Und",
+     "start": 30.965,
+     "end": 31.135
+    },
+    {
+     "word": "alles",
+     "start": 31.135,
+     "end": 31.418
+    },
+    {
+     "word": "ist",
+     "start": 31.418,
+     "end": 31.588
+    },
+    {
+     "word": "raus.",
+     "start": 31.588,
+     "end": 31.814
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Und beim nächsten Splitter geht alles wieder von vorne los.",
+   "tts": "Und beim nächsten Splitter geht alles wieder von vorne los.",
+   "start": 32.398,
+   "end": 34.667,
+   "words": [
+    {
+     "word": "Und",
+     "start": 32.398,
+     "end": 32.537
+    },
+    {
+     "word": "beim",
+     "start": 32.537,
+     "end": 32.722
+    },
+    {
+     "word": "nächsten",
+     "start": 32.722,
+     "end": 33.093
+    },
+    {
+     "word": "Splitter",
+     "start": 33.093,
+     "end": 33.463
+    },
+    {
+     "word": "geht",
+     "start": 33.463,
+     "end": 33.648
+    },
+    {
+     "word": "alles",
+     "start": 33.648,
+     "end": 33.88
+    },
+    {
+     "word": "wieder",
+     "start": 33.88,
+     "end": 34.158
+    },
+    {
+     "word": "von",
+     "start": 34.158,
+     "end": 34.297
+    },
+    {
+     "word": "vorne",
+     "start": 34.297,
+     "end": 34.528
+    },
+    {
+     "word": "los.",
+     "start": 34.528,
+     "end": 34.667
+    }
+   ]
+  }
+ ]
+}

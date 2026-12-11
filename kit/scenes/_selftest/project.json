@@ -1,0 +1,10 @@
+{
+  "name": "selftest-timeline",
+  "note": "Thử timeline nhiều cảnh: _selftest → (dissolve 0,5 s) _template → (dip 0,27 s) _selftest seed 7. Mở: index.html?project=scenes/_selftest/project.json",
+  "plugins": [],
+  "timeline": [
+    { "id": "a", "scene": "_selftest" },
+    { "id": "b", "scene": "_template", "transition": { "type": "dissolve", "dur": 0.5 } },
+    { "id": "c", "scene": "_selftest", "dur": 2, "transition": "dip", "params": { "seed": 7 } }
+  ]
+}

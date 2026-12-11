@@ -1,0 +1,556 @@
+{
+ "voice": {
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "voice_id": "raYPS0b2ZPlIzZWkcD0G",
+  "voice_name": "Lars"
+ },
+ "duration_s": 37.132,
+ "sample_rate": 48000,
+ "tempo_applied": 1,
+ "timing_source": "sentence: API SRT cues remapped through pause-edit + tempo; words: estimated by letter count",
+ "word_timing": "estimated",
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Wie lang wären deine Blutgefäße, wenn du sie alle herausziehst?",
+   "tts": "Wie lang wären deine Blutgefäße, wenn du sie alle herausziehst?",
+   "start": 0.111,
+   "end": 3.238,
+   "words": [
+    {
+     "word": "Wie",
+     "start": 0.111,
+     "end": 0.291
+    },
+    {
+     "word": "lang",
+     "start": 0.291,
+     "end": 0.532
+    },
+    {
+     "word": "wären",
+     "start": 0.532,
+     "end": 0.833
+    },
+    {
+     "word": "deine",
+     "start": 0.833,
+     "end": 1.133
+    },
+    {
+     "word": "Blutgefäße,",
+     "start": 1.133,
+     "end": 1.735
+    },
+    {
+     "word": "wenn",
+     "start": 1.735,
+     "end": 1.975
+    },
+    {
+     "word": "du",
+     "start": 1.975,
+     "end": 2.095
+    },
+    {
+     "word": "sie",
+     "start": 2.095,
+     "end": 2.276
+    },
+    {
+     "word": "alle",
+     "start": 2.276,
+     "end": 2.516
+    },
+    {
+     "word": "herausziehst?",
+     "start": 2.516,
+     "end": 3.238
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Ein Bundesliga-Spielfeld, also gerade mal 105 Meter? Falsch.",
+   "tts": "Ein Bundesligaspielfeld, also gerade mal hundertfünf Meter? Falsch. ¶",
+   "start": 3.461,
+   "end": 6.896,
+   "words": [
+    {
+     "word": "Ein",
+     "start": 3.461,
+     "end": 3.671
+    },
+    {
+     "word": "Bundesliga-Spielfeld,",
+     "start": 3.671,
+     "end": 5.003
+    },
+    {
+     "word": "also",
+     "start": 5.003,
+     "end": 5.284
+    },
+    {
+     "word": "gerade",
+     "start": 5.284,
+     "end": 5.704
+    },
+    {
+     "word": "mal",
+     "start": 5.704,
+     "end": 5.914
+    },
+    {
+     "word": "105",
+     "start": 5.914,
+     "end": 6.125
+    },
+    {
+     "word": "Meter?",
+     "start": 6.125,
+     "end": 6.475
+    },
+    {
+     "word": "Falsch.",
+     "start": 6.475,
+     "end": 6.896
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "In dir stecken Milliarden winziger Adern – auf einem Quadratmillimeter tausende Kapillaren, zehnmal dünner als ein Haar.",
+   "tts": "In dir stecken Milliarden winziger Adern, auf einem Quadratmillimeter tausende Kapillaren, zehnmal dünner als ein Haar.",
+   "start": 7.63,
+   "end": 13.88,
+   "words": [
+    {
+     "word": "In",
+     "start": 7.63,
+     "end": 7.754
+    },
+    {
+     "word": "dir",
+     "start": 7.754,
+     "end": 7.94
+    },
+    {
+     "word": "stecken",
+     "start": 7.94,
+     "end": 8.373
+    },
+    {
+     "word": "Milliarden",
+     "start": 8.373,
+     "end": 8.992
+    },
+    {
+     "word": "winziger",
+     "start": 8.992,
+     "end": 9.487
+    },
+    {
+     "word": "Adern",
+     "start": 9.487,
+     "end": 9.796
+    },
+    {
+     "word": "auf",
+     "start": 9.796,
+     "end": 9.982
+    },
+    {
+     "word": "einem",
+     "start": 9.982,
+     "end": 10.291
+    },
+    {
+     "word": "Quadratmillimeter",
+     "start": 10.291,
+     "end": 11.343
+    },
+    {
+     "word": "tausende",
+     "start": 11.343,
+     "end": 11.838
+    },
+    {
+     "word": "Kapillaren,",
+     "start": 11.838,
+     "end": 12.457
+    },
+    {
+     "word": "zehnmal",
+     "start": 12.457,
+     "end": 12.89
+    },
+    {
+     "word": "dünner",
+     "start": 12.89,
+     "end": 13.261
+    },
+    {
+     "word": "als",
+     "start": 13.261,
+     "end": 13.447
+    },
+    {
+     "word": "ein",
+     "start": 13.447,
+     "end": 13.633
+    },
+    {
+     "word": "Haar.",
+     "start": 13.633,
+     "end": 13.88
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Starten wir am Berliner Fernsehturm und spulen alles ab.",
+   "tts": "Starten wir am Berliner Fernsehturm und spulen alles ab.",
+   "start": 14.202,
+   "end": 16.72,
+   "words": [
+    {
+     "word": "Starten",
+     "start": 14.202,
+     "end": 14.577
+    },
+    {
+     "word": "wir",
+     "start": 14.577,
+     "end": 14.737
+    },
+    {
+     "word": "am",
+     "start": 14.737,
+     "end": 14.844
+    },
+    {
+     "word": "Berliner",
+     "start": 14.844,
+     "end": 15.273
+    },
+    {
+     "word": "Fernsehturm",
+     "start": 15.273,
+     "end": 15.862
+    },
+    {
+     "word": "und",
+     "start": 15.862,
+     "end": 16.023
+    },
+    {
+     "word": "spulen",
+     "start": 16.023,
+     "end": 16.345
+    },
+    {
+     "word": "alles",
+     "start": 16.345,
+     "end": 16.612
+    },
+    {
+     "word": "ab.",
+     "start": 16.612,
+     "end": 16.72
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Nach 13.200 Kilometern liegen alle deutschen Autobahnen hinter dir.",
+   "tts": "Nach dreizehntausendzweihundert Kilometern liegen alle deutschen Autobahnen hinter dir.",
+   "start": 17.084,
+   "end": 20.832,
+   "words": [
+    {
+     "word": "Nach",
+     "start": 17.084,
+     "end": 17.347
+    },
+    {
+     "word": "13.200",
+     "start": 17.347,
+     "end": 17.676
+    },
+    {
+     "word": "Kilometern",
+     "start": 17.676,
+     "end": 18.334
+    },
+    {
+     "word": "liegen",
+     "start": 18.334,
+     "end": 18.728
+    },
+    {
+     "word": "alle",
+     "start": 18.728,
+     "end": 18.991
+    },
+    {
+     "word": "deutschen",
+     "start": 18.991,
+     "end": 19.583
+    },
+    {
+     "word": "Autobahnen",
+     "start": 19.583,
+     "end": 20.241
+    },
+    {
+     "word": "hinter",
+     "start": 20.241,
+     "end": 20.635
+    },
+    {
+     "word": "dir.",
+     "start": 20.635,
+     "end": 20.832
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Weiter über die Alpen, über Kontinente und Meere …",
+   "tts": "Weiter über die Alpen, über Kontinente und Meere…",
+   "start": 21.075,
+   "end": 23.825,
+   "words": [
+    {
+     "word": "Weiter",
+     "start": 21.075,
+     "end": 21.488
+    },
+    {
+     "word": "über",
+     "start": 21.488,
+     "end": 21.763
+    },
+    {
+     "word": "die",
+     "start": 21.763,
+     "end": 21.969
+    },
+    {
+     "word": "Alpen,",
+     "start": 21.969,
+     "end": 22.313
+    },
+    {
+     "word": "über",
+     "start": 22.313,
+     "end": 22.588
+    },
+    {
+     "word": "Kontinente",
+     "start": 22.588,
+     "end": 23.275
+    },
+    {
+     "word": "und",
+     "start": 23.275,
+     "end": 23.481
+    },
+    {
+     "word": "Meere",
+     "start": 23.481,
+     "end": 23.825
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Am Ende: 100.000 Kilometer – 2,5-mal um die Erde!",
+   "tts": "Am Ende: hunderttausend Kilometer, zweieinhalbmal um die Erde!",
+   "start": 23.825,
+   "end": 27.763,
+   "words": [
+    {
+     "word": "Am",
+     "start": 23.825,
+     "end": 24.05
+    },
+    {
+     "word": "Ende:",
+     "start": 24.05,
+     "end": 24.5
+    },
+    {
+     "word": "100.000",
+     "start": 24.5,
+     "end": 25.175
+    },
+    {
+     "word": "Kilometer",
+     "start": 25.175,
+     "end": 26.188
+    },
+    {
+     "word": "2,5-mal",
+     "start": 26.188,
+     "end": 26.75
+    },
+    {
+     "word": "um",
+     "start": 26.75,
+     "end": 26.976
+    },
+    {
+     "word": "die",
+     "start": 26.976,
+     "end": 27.313
+    },
+    {
+     "word": "Erde!",
+     "start": 27.313,
+     "end": 27.763
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Und deine 5 Liter Blut? Weil alles parallel läuft, pumpt dein Herz sie in 60 Sekunden einmal durch.",
+   "tts": "Und deine fünf Liter Blut? Weil alles parallel läuft, pumpt dein Herz sie in sechzig Sekunden einmal durch. ¶",
+   "start": 27.77,
+   "end": 33.469,
+   "words": [
+    {
+     "word": "Und",
+     "start": 27.77,
+     "end": 27.986
+    },
+    {
+     "word": "deine",
+     "start": 27.986,
+     "end": 28.347
+    },
+    {
+     "word": "5",
+     "start": 28.347,
+     "end": 28.419
+    },
+    {
+     "word": "Liter",
+     "start": 28.419,
+     "end": 28.78
+    },
+    {
+     "word": "Blut?",
+     "start": 28.78,
+     "end": 29.068
+    },
+    {
+     "word": "Weil",
+     "start": 29.068,
+     "end": 29.357
+    },
+    {
+     "word": "alles",
+     "start": 29.357,
+     "end": 29.718
+    },
+    {
+     "word": "parallel",
+     "start": 29.718,
+     "end": 30.295
+    },
+    {
+     "word": "läuft,",
+     "start": 30.295,
+     "end": 30.656
+    },
+    {
+     "word": "pumpt",
+     "start": 30.656,
+     "end": 31.016
+    },
+    {
+     "word": "dein",
+     "start": 31.016,
+     "end": 31.305
+    },
+    {
+     "word": "Herz",
+     "start": 31.305,
+     "end": 31.594
+    },
+    {
+     "word": "sie",
+     "start": 31.594,
+     "end": 31.81
+    },
+    {
+     "word": "in",
+     "start": 31.81,
+     "end": 31.954
+    },
+    {
+     "word": "60",
+     "start": 31.954,
+     "end": 32.099
+    },
+    {
+     "word": "Sekunden",
+     "start": 32.099,
+     "end": 32.676
+    },
+    {
+     "word": "einmal",
+     "start": 32.676,
+     "end": 33.109
+    },
+    {
+     "word": "durch.",
+     "start": 33.109,
+     "end": 33.469
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Sechzig Sekunden. Genau jetzt, in dir.",
+   "tts": "Sechzig Sekunden. Genau jetzt, in dir.",
+   "start": 33.948,
+   "end": 36.683,
+   "words": [
+    {
+     "word": "Sechzig",
+     "start": 33.948,
+     "end": 34.586
+    },
+    {
+     "word": "Sekunden.",
+     "start": 34.586,
+     "end": 35.315
+    },
+    {
+     "word": "Genau",
+     "start": 35.315,
+     "end": 35.771
+    },
+    {
+     "word": "jetzt,",
+     "start": 35.771,
+     "end": 36.227
+    },
+    {
+     "word": "in",
+     "start": 36.227,
+     "end": 36.409
+    },
+    {
+     "word": "dir.",
+     "start": 36.409,
+     "end": 36.683
+    }
+   ]
+  }
+ ]
+}

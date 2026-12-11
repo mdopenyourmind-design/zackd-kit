@@ -1,0 +1,9 @@
+{
+ "name": "thumb_c",
+ "note": "Thumbnail C (cảnh tĩnh, macro bàn chân) — dựng bằng make_thumbs.mjs, không phải video.",
+ "plugins": ["core/look.js"],
+ "timeline": [
+  { "id": "thumb_c", "scene": "thumb_c.js", "start": 0, "dur": 1,
+    "env": { "preset": "sea_clear", "seaY": -15, "sunAz": -75, "waves": 0.4, "haze": 0.15, "blur": 0.55, "exposure": 1.12, "fill": 0.6 } }
+ ]
+}

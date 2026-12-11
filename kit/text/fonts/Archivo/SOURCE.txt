@@ -1,0 +1,7 @@
+Ho font: Archivo
+URL kho chinh thuc: https://github.com/google/fonts/tree/main/ofl/archivo
+URL tai file:
+  - https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf
+  - https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo-Italic%5Bwdth%2Cwght%5D.ttf
+Ngay tai: 2026-12-06
+Giay phep ghi nhan: SIL Open Font License 1.1 (OFL-1.1)

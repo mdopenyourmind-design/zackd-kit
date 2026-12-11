@@ -1,0 +1,8 @@
+{
+  "name": "looktest_sss",
+  "note": "Cảnh thử pass SSS của M2. Mở: index.html?project=scenes/_looktest/project_sss.json",
+  "plugins": ["core/look.js"],
+  "timeline": [
+    { "id": "sss", "scene": "sss_scene.js" }
+  ]
+}

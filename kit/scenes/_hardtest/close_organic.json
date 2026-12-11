@@ -1,0 +1,2 @@
+{ "name": "hardtest_close_organic", "note": "Ảnh cận đồng thau / chì / da / nhựa cho README_HARD (máy đứng yên).", "plugins": ["core/look.js"],
+  "timeline": [ { "id": "hard", "scene": "_hardtest", "params": { "cam": { "az": 2, "el": 15, "dist": 2.3, "target": [0.36, 0.3, -0.1] } } } ] }

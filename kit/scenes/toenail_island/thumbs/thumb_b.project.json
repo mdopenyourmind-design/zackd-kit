@@ -1,0 +1,6 @@
+{
+ "name": "thumb_b",
+ "note": "Thumbnail B (cảnh tĩnh, mặt cắt) — dựng bằng make_thumbs.mjs, không phải video.",
+ "plugins": ["core/look.js"],
+ "timeline": [ { "id": "thumb_b", "scene": "thumb_b.js", "start": 0, "dur": 1 } ]
+}

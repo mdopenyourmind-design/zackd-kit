@@ -1,0 +1,646 @@
+{
+ "voice": {
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "voice_id": "raYPS0b2ZPlIzZWkcD0G",
+  "voice_name": "Lars"
+ },
+ "duration_s": 39.4,
+ "sample_rate": 48000,
+ "tempo_applied": 1.05,
+ "timing_source": "sentence: API SRT cues remapped through pause-edit + tempo; words: estimated by letter count",
+ "word_timing": "estimated",
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Was passiert, wenn alle ihre Fußnägel in die Nordsee werfen?",
+   "tts": "Was passiert, wenn alle ihre Fußnägel in die Nordsee werfen?",
+   "start": 0.107,
+   "end": 2.864,
+   "words": [
+    {
+     "word": "Was",
+     "start": 0.107,
+     "end": 0.275
+    },
+    {
+     "word": "passiert,",
+     "start": 0.275,
+     "end": 0.726
+    },
+    {
+     "word": "wenn",
+     "start": 0.726,
+     "end": 0.951
+    },
+    {
+     "word": "alle",
+     "start": 0.951,
+     "end": 1.176
+    },
+    {
+     "word": "ihre",
+     "start": 1.176,
+     "end": 1.401
+    },
+    {
+     "word": "Fußnägel",
+     "start": 1.401,
+     "end": 1.851
+    },
+    {
+     "word": "in",
+     "start": 1.851,
+     "end": 1.964
+    },
+    {
+     "word": "die",
+     "start": 1.964,
+     "end": 2.133
+    },
+    {
+     "word": "Nordsee",
+     "start": 2.133,
+     "end": 2.527
+    },
+    {
+     "word": "werfen?",
+     "start": 2.527,
+     "end": 2.864
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "8,2 Milliarden Menschen – also 82 Milliarden Schnipsel auf einmal.",
+   "tts": "Acht Komma zwei Milliarden Menschen… also zweiundachtzig Milliarden Schnipsel auf einmal.",
+   "start": 3.096,
+   "end": 7.204,
+   "words": [
+    {
+     "word": "8,2",
+     "start": 3.096,
+     "end": 3.249
+    },
+    {
+     "word": "Milliarden",
+     "start": 3.249,
+     "end": 4.009
+    },
+    {
+     "word": "Menschen",
+     "start": 4.009,
+     "end": 4.618
+    },
+    {
+     "word": "also",
+     "start": 4.618,
+     "end": 4.922
+    },
+    {
+     "word": "82",
+     "start": 4.922,
+     "end": 5.074
+    },
+    {
+     "word": "Milliarden",
+     "start": 5.074,
+     "end": 5.835
+    },
+    {
+     "word": "Schnipsel",
+     "start": 5.835,
+     "end": 6.52
+    },
+    {
+     "word": "auf",
+     "start": 6.52,
+     "end": 6.748
+    },
+    {
+     "word": "einmal.",
+     "start": 6.748,
+     "end": 7.204
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Eine Rieseninsel?",
+   "tts": "Eine Rieseninsel?",
+   "start": 7.48,
+   "end": 8.345,
+   "words": [
+    {
+     "word": "Eine",
+     "start": 7.48,
+     "end": 7.711
+    },
+    {
+     "word": "Rieseninsel?",
+     "start": 7.711,
+     "end": 8.345
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Falsch gedacht.",
+   "tts": "Falsch gedacht. ¶",
+   "start": 8.577,
+   "end": 9.221,
+   "words": [
+    {
+     "word": "Falsch",
+     "start": 8.577,
+     "end": 8.874
+    },
+    {
+     "word": "gedacht.",
+     "start": 8.874,
+     "end": 9.221
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Einmal Schneiden bringt nur 1.640 Tonnen – kaum ein Olympiabecken.",
+   "tts": "Einmal Schneiden bringt nur eintausendsechshundertvierzig Tonnen… kaum ein Olympiabecken.",
+   "start": 9.458,
+   "end": 13.782,
+   "words": [
+    {
+     "word": "Einmal",
+     "start": 9.458,
+     "end": 9.938
+    },
+    {
+     "word": "Schneiden",
+     "start": 9.938,
+     "end": 10.659
+    },
+    {
+     "word": "bringt",
+     "start": 10.659,
+     "end": 11.14
+    },
+    {
+     "word": "nur",
+     "start": 11.14,
+     "end": 11.38
+    },
+    {
+     "word": "1.640",
+     "start": 11.38,
+     "end": 11.7
+    },
+    {
+     "word": "Tonnen",
+     "start": 11.7,
+     "end": 12.181
+    },
+    {
+     "word": "kaum",
+     "start": 12.181,
+     "end": 12.501
+    },
+    {
+     "word": "ein",
+     "start": 12.501,
+     "end": 12.741
+    },
+    {
+     "word": "Olympiabecken.",
+     "start": 12.741,
+     "end": 13.782
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Und schwimmen? Fehlanzeige.",
+   "tts": "Und schwimmen? Fehlanzeige.",
+   "start": 14.019,
+   "end": 15.418,
+   "words": [
+    {
+     "word": "Und",
+     "start": 14.019,
+     "end": 14.201
+    },
+    {
+     "word": "schwimmen?",
+     "start": 14.201,
+     "end": 14.749
+    },
+    {
+     "word": "Fehlanzeige.",
+     "start": 14.749,
+     "end": 15.418
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Keratin ist dichter als Salzwasser.",
+   "tts": "Keratin ist dichter als Salzwasser.",
+   "start": 15.76,
+   "end": 17.429,
+   "words": [
+    {
+     "word": "Keratin",
+     "start": 15.76,
+     "end": 16.149
+    },
+    {
+     "word": "ist",
+     "start": 16.149,
+     "end": 16.316
+    },
+    {
+     "word": "dichter",
+     "start": 16.316,
+     "end": 16.706
+    },
+    {
+     "word": "als",
+     "start": 16.706,
+     "end": 16.873
+    },
+    {
+     "word": "Salzwasser.",
+     "start": 16.873,
+     "end": 17.429
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Als weißer Keratin-Schneesturm sinkt alles auf den Meeresgrund.",
+   "tts": "Als weißer Keratinschneesturm sinkt alles auf den Meeresgrund.",
+   "start": 17.641,
+   "end": 20.6,
+   "words": [
+    {
+     "word": "Als",
+     "start": 17.641,
+     "end": 17.805
+    },
+    {
+     "word": "weißer",
+     "start": 17.805,
+     "end": 18.134
+    },
+    {
+     "word": "Keratin-Schneesturm",
+     "start": 18.134,
+     "end": 19.121
+    },
+    {
+     "word": "sinkt",
+     "start": 19.121,
+     "end": 19.395
+    },
+    {
+     "word": "alles",
+     "start": 19.395,
+     "end": 19.669
+    },
+    {
+     "word": "auf",
+     "start": 19.669,
+     "end": 19.833
+    },
+    {
+     "word": "den",
+     "start": 19.833,
+     "end": 19.998
+    },
+    {
+     "word": "Meeresgrund.",
+     "start": 19.998,
+     "end": 20.6
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Dort erstickt es Seetang und Fische – Schicht um Schicht.",
+   "tts": "Dort erstickt es Seetang und Fische… Schicht um Schicht.",
+   "start": 20.838,
+   "end": 23.742,
+   "words": [
+    {
+     "word": "Dort",
+     "start": 20.838,
+     "end": 21.091
+    },
+    {
+     "word": "erstickt",
+     "start": 21.091,
+     "end": 21.596
+    },
+    {
+     "word": "es",
+     "start": 21.596,
+     "end": 21.722
+    },
+    {
+     "word": "Seetang",
+     "start": 21.722,
+     "end": 22.164
+    },
+    {
+     "word": "und",
+     "start": 22.164,
+     "end": 22.353
+    },
+    {
+     "word": "Fische",
+     "start": 22.353,
+     "end": 22.732
+    },
+    {
+     "word": "Schicht",
+     "start": 22.732,
+     "end": 23.174
+    },
+    {
+     "word": "um",
+     "start": 23.174,
+     "end": 23.3
+    },
+    {
+     "word": "Schicht.",
+     "start": 23.3,
+     "end": 23.742
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Über 80 Jahre wachsen so rund 2 Millionen Tonnen Riff.",
+   "tts": "Über achtzig Jahre wachsen so rund zwei Millionen Tonnen Riff.",
+   "start": 23.965,
+   "end": 26.654,
+   "words": [
+    {
+     "word": "Über",
+     "start": 23.965,
+     "end": 24.21
+    },
+    {
+     "word": "80",
+     "start": 24.21,
+     "end": 24.332
+    },
+    {
+     "word": "Jahre",
+     "start": 24.332,
+     "end": 24.637
+    },
+    {
+     "word": "wachsen",
+     "start": 24.637,
+     "end": 25.065
+    },
+    {
+     "word": "so",
+     "start": 25.065,
+     "end": 25.188
+    },
+    {
+     "word": "rund",
+     "start": 25.188,
+     "end": 25.432
+    },
+    {
+     "word": "2",
+     "start": 25.432,
+     "end": 25.493
+    },
+    {
+     "word": "Millionen",
+     "start": 25.493,
+     "end": 26.043
+    },
+    {
+     "word": "Tonnen",
+     "start": 26.043,
+     "end": 26.41
+    },
+    {
+     "word": "Riff.",
+     "start": 26.41,
+     "end": 26.654
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Plötzlich bricht der Berg durch die Wellen – neben einem Fischkutter.",
+   "tts": "Plötzlich bricht der Berg durch die Wellen, neben einem Fischkutter.",
+   "start": 26.865,
+   "end": 29.777,
+   "words": [
+    {
+     "word": "Plötzlich",
+     "start": 26.865,
+     "end": 27.325
+    },
+    {
+     "word": "bricht",
+     "start": 27.325,
+     "end": 27.631
+    },
+    {
+     "word": "der",
+     "start": 27.631,
+     "end": 27.784
+    },
+    {
+     "word": "Berg",
+     "start": 27.784,
+     "end": 27.989
+    },
+    {
+     "word": "durch",
+     "start": 27.989,
+     "end": 28.244
+    },
+    {
+     "word": "die",
+     "start": 28.244,
+     "end": 28.397
+    },
+    {
+     "word": "Wellen",
+     "start": 28.397,
+     "end": 28.704
+    },
+    {
+     "word": "neben",
+     "start": 28.704,
+     "end": 28.959
+    },
+    {
+     "word": "einem",
+     "start": 28.959,
+     "end": 29.215
+    },
+    {
+     "word": "Fischkutter.",
+     "start": 29.215,
+     "end": 29.777
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Auf flacher Sandbank: 70 Bundesliga-Felder – fast wie Helgolands Nachbar Düne.",
+   "tts": "Auf flacher Sandbank: siebzig Bundesligafelder… fast wie Helgolands Nachbar Düne.",
+   "start": 29.806,
+   "end": 34.091,
+   "words": [
+    {
+     "word": "Auf",
+     "start": 29.806,
+     "end": 30.007
+    },
+    {
+     "word": "flacher",
+     "start": 30.007,
+     "end": 30.476
+    },
+    {
+     "word": "Sandbank:",
+     "start": 30.476,
+     "end": 31.011
+    },
+    {
+     "word": "70",
+     "start": 31.011,
+     "end": 31.145
+    },
+    {
+     "word": "Bundesliga-Felder",
+     "start": 31.145,
+     "end": 32.216
+    },
+    {
+     "word": "fast",
+     "start": 32.216,
+     "end": 32.484
+    },
+    {
+     "word": "wie",
+     "start": 32.484,
+     "end": 32.685
+    },
+    {
+     "word": "Helgolands",
+     "start": 32.685,
+     "end": 33.354
+    },
+    {
+     "word": "Nachbar",
+     "start": 33.354,
+     "end": 33.823
+    },
+    {
+     "word": "Düne.",
+     "start": 33.823,
+     "end": 34.091
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Barfuß darüber laufen? Jeder Schritt knirscht.",
+   "tts": "Barfuß darüber laufen? Jeder Schritt knirscht.",
+   "start": 34.324,
+   "end": 36.625,
+   "words": [
+    {
+     "word": "Barfuß",
+     "start": 34.324,
+     "end": 34.678
+    },
+    {
+     "word": "darüber",
+     "start": 34.678,
+     "end": 35.091
+    },
+    {
+     "word": "laufen?",
+     "start": 35.091,
+     "end": 35.445
+    },
+    {
+     "word": "Jeder",
+     "start": 35.445,
+     "end": 35.74
+    },
+    {
+     "word": "Schritt",
+     "start": 35.74,
+     "end": 36.153
+    },
+    {
+     "word": "knirscht.",
+     "start": 36.153,
+     "end": 36.625
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Alles beginnt mit diesem Klick – also frag dich:",
+   "tts": "Alles beginnt mit diesem Klick… also frag dich… ⟂ was wäre, wenn.",
+   "start": 36.625,
+   "end": 38.924,
+   "words": [
+    {
+     "word": "Alles",
+     "start": 36.625,
+     "end": 36.927
+    },
+    {
+     "word": "beginnt",
+     "start": 36.927,
+     "end": 37.351
+    },
+    {
+     "word": "mit",
+     "start": 37.351,
+     "end": 37.532
+    },
+    {
+     "word": "diesem",
+     "start": 37.532,
+     "end": 37.896
+    },
+    {
+     "word": "Klick",
+     "start": 37.896,
+     "end": 38.198
+    },
+    {
+     "word": "also",
+     "start": 38.198,
+     "end": 38.44
+    },
+    {
+     "word": "frag",
+     "start": 38.44,
+     "end": 38.682
+    },
+    {
+     "word": "dich:",
+     "start": 38.682,
+     "end": 38.924
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "_readme": "Giọng mặc định của kit (xem README.md). Sửa ở đây, không sửa trong make_voice.mjs. API key KHÔNG nằm ở đây (đọc từ ~/.claude/skills/taogiongai-tts/config.json hoặc env TAOGIONGAI_API_KEY).",
+ "_status": "CHƯA ĐẠT đích agy trung vị > 9,0 (3 phiên mù có REF). Tốt nhất: vòng 15 trung vị 8.5 (8.6/8.5/8.4), thắng mốc vòng 12 ở cả 3 phiên. Giọng KHÔ.",
+ "tts": {
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "voice_id": "raYPS0b2ZPlIzZWkcD0G",
+  "voice_name": "Lars",
+  "language_code": "de",
+  "speed": 1.05,
+  "stability": 0.35
+ },
+ "writing": {
+  "line_joiner": " ",
+  "rewrites": [
+   [
+    "2,4 Millimeter",
+    "zwei Komma vier Millimeter"
+   ],
+   [
+    "1,85 bar",
+    "eins Komma acht fünf Bar"
+   ],
+   [
+    "Notfall-Programm",
+    "Notfallprogramm"
+   ],
+   [
+    "Hydraulik-Kammer",
+    "Hydraulikkammer"
+   ],
+   [
+    "Hydraulik-Kanone",
+    "Hydraulikkanone"
+   ],
+   [
+    "Kamikazezellen",
+    "Kamikaazezellen"
+   ],
+   [
+    "Kamikaze",
+    "Kamikaaze"
+   ],
+   [
+    "Joule",
+    "Dschul"
+   ]
+  ],
+  "_notes": [
+   "Mỗi dòng = 1 câu. Cú pháp: hiển thị || văn bản gửi TTS. Dòng bắt đầu bằng # là chú thích.",
+   "Số viết bằng chữ; số thập phân đọc từng chữ số (eins Komma acht fünf).",
+   "Thẻ [..] bị taogiongai xoá - không dùng. Dùng dấu phẩy, ... và ¶ cuối dòng (ngắt dài).",
+   "⟂ trong dòng cuối: phần sau là câu nối giả để giữ ngữ điệu mở, bị cắt bỏ.",
+   "Cách đọc số/đơn vị/từ khó: theo _voice/PRONUNCIATION.md. Dòng có || thì phần sau || gửi thẳng TTS, KHÔNG qua rewrites: phải tự ghi phiên âm (vd. Kamikaazezellen, Dschul)."
+  ]
+ },
+ "post": {
+  "sample_rate": 48000,
+  "silence_threshold_db": -45,
+  "silence_min_s": 0.12,
+  "lead_s": 0.04,
+  "tail_s": 0.5,
+  "end_fade_s": 0.15,
+  "mid_pause_from_s": 9,
+  "mid_pause_to_s": 9,
+  "long_pause_from_s": 0.3,
+  "long_pause_to_s": 0.22,
+  "edit_fade_s": 0.01,
+  "tempo_min": 1,
+  "tempo_max": 1.12,
+  "chain": [
+   "highpass=f=80:poles=2",
+   "equalizer=f=180:t=q:w=1.0:g=2",
+   "equalizer=f=320:t=q:w=1.0:g=-1",
+   "equalizer=f=3800:t=q:w=0.8:g=-3",
+   "highshelf=f=7500:g=-2",
+   "deesser=i=0.5:m=0.5:f=0.5",
+   "acompressor=threshold=0.18:ratio=1.4:attack=15:release=200:makeup=1"
+  ],
+  "loudness": {
+   "I": -16,
+   "TP": -1.5,
+   "LRA": 9
+  },
+  "room_tone_db": -54,
+  "sentence_gap_min_s": 0.18,
+  "para_gap_s": 0.5,
+  "target_wpm": null,
+  "tempo": 1,
+  "breath_db": -33,
+  "breath_gain_db": null,
+  "breath_para_only": true,
+  "breath_para_gain_db": -12,
+  "room": {
+   "level": 0,
+   "_reason": "TẮT: chủ dự án nghe mẫu cũ (level 0.05) thấy vang khó chịu; giọng phải khô hoàn toàn, không reverb/IR/aecho. Đặt level > 0 chỉ khi chủ dự án yêu cầu.",
+   "tau_s": 0.07,
+   "length_s": 0.35,
+   "highpass_hz": 300,
+   "lowpass_hz": 5000
+  }
+ }
+}

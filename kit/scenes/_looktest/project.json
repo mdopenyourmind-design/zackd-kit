@@ -1,0 +1,8 @@
+{
+  "name": "looktest",
+  "note": "Cảnh thử M2 (ánh sáng, nền, hậu kỳ). Mở: index.html?project=scenes/_looktest/project.json",
+  "plugins": ["core/look.js"],
+  "timeline": [
+    { "id": "look", "scene": "_looktest" }
+  ]
+}

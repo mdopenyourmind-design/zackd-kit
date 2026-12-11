@@ -1,0 +1,31 @@
+{
+ "note": "renderAt + readPixels 1080×1920 SS2, shot a của _envtest (dip: chân + tay cắm nước), trong trang (không tính ghi PNG); sea_day = trời thủ tục không chạm nước, sea_midday = HDRI + chạm nước",
+ "n": 120,
+ "res": [
+  {
+   "env": "studio_blue",
+   "msPerFrame": 31.6,
+   "fps": 31.6
+  },
+  {
+   "env": "sea_day",
+   "msPerFrame": 32.4,
+   "fps": 30.88
+  },
+  {
+   "env": "sea_midday",
+   "msPerFrame": 32,
+   "fps": 31.22
+  },
+  {
+   "env": "sea_sunset",
+   "msPerFrame": 34.2,
+   "fps": 29.26
+  },
+  {
+   "env": "underwater",
+   "msPerFrame": 31.7,
+   "fps": 31.54
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+Ho font: Outfit
+URL kho chinh thuc: https://github.com/google/fonts/tree/main/ofl/outfit
+URL tai file:
+  - https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/Outfit%5Bwght%5D.ttf
+Ngay tai: 2026-12-06
+Giay phep ghi nhan: SIL Open Font License 1.1 (OFL-1.1)

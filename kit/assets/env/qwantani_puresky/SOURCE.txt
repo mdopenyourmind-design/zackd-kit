@@ -1,0 +1,7 @@
+Nguồn: Poly Haven — https://polyhaven.com/a/qwantani_puresky
+API: https://api.polyhaven.com/info/qwantani_puresky
+Giấy phép: CC0 1.0 (https://polyhaven.com/license)
+Ngày tải: 2026-12-07 (leader tải, chủ dự án duyệt trực tiếp: tải CC0 < 1 GB)
+sha256:
+2759431583bc32ae741f276c10b0d7993375c81ca050c87cde844975bb9c0ea3 *kit/assets/env/qwantani_puresky/qwantani_puresky_2k.hdr
+5776f890607ff98e21cc1f04bdc3dacbdf33795386dbebb418f42b0fc92814d1 *kit/assets/env/qwantani_puresky/qwantani_puresky_4k.hdr

@@ -1,0 +1,18 @@
+geo_data.js — nguồn dữ liệu (tải 08/12/2026)
+
+Natural Earth (https://www.naturalearthdata.com), bản phân phối GeoJSON của dự án nvkelso/natural-earth-vector (nhánh master):
+  - ne_50m_land.geojson               https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson               (1.636.166 byte)
+  - ne_50m_admin_0_countries.geojson  https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson  (3.083.490 byte)
+  - (đã tải để so, không dùng) ne_110m_land.geojson
+
+Giấy phép: Public Domain ("Natural Earth is in the public domain" — https://www.naturalearthdata.com/about/terms-of-use/).
+
+Xử lý (script tạm, đã xoá; mô tả để làm lại):
+  - LAND_50M: mọi đa giác của ne_50m_land, chỉ vành ngoài (bỏ hồ), Douglas–Peucker dung sai 0,035°, bỏ đảo diện tích < 0,08 độ²,
+    làm tròn 0,01° → 427 vành, 21.005 điểm (từ 60.278).
+  - DEU_50M: các đa giác của ne_50m_admin_0_countries có ADM0_A3 = "DEU" (đất liền + đảo Rügen, Fehmarn, Bắc Frisia…),
+    Douglas–Peucker 0,008°, bỏ đảo < 0,002 độ², làm tròn 0,005° → 6 vành, 431 điểm (từ 562).
+  - Ghi thành ES module (mảng phẳng [lon, lat, …] mỗi vành) để common.js import tĩnh (không fetch lúc chạy).
+File gốc .geojson không giữ lại trong kit (chỉ giữ geo_data.js, 275 KB).
+Dùng ở: createGermanyMap (biên tấm Đức, S05–S06), createGlobe (texture lục địa + miếng dán Đức, S07–S08), inGermany().
+Dự phòng (khi geo_data.js rỗng): 54 điểm biên Đức của KE_HOACH_CHI_TIET mục 2.6 (DEU_FALLBACK trong common.js).
